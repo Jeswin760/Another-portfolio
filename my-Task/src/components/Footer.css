@@ -1,0 +1,22 @@
+.footer-section {
+  padding: 30px 0;
+  text-align: center;
+  background-color: #0d0d2b;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #aaa;
+  font-size: 0.9em;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 25px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-section {
+    padding: 20px 0;
+    font-size: 0.8em;
+  }
+}
